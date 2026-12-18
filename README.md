@@ -3,4 +3,7 @@
 ## Instructions
 
 ```md
+npm run dev
+
+npm run lint
 ```
