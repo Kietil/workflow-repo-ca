@@ -8,6 +8,7 @@
     "lint": "eslint .",
     "prepare": "husky",
     "test": "vitest",
+    "test:e2e": "playwright test",
     "start": "live-server --port=5500"
   },
   "keywords": [],
